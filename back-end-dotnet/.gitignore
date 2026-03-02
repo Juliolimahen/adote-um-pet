@@ -1,0 +1,22 @@
+## Visual Studio
+.vs/
+*.user
+*.suo
+
+## Build results
+bin/
+obj/
+
+## NuGet
+*.nupkg
+.nuget/
+
+## Rider
+.idea/
+
+## Windows
+Thumbs.db
+Desktop.ini
+
+## macOS
+.DS_Store
